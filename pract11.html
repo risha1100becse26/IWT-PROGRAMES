@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            margin: 0;
+        }
+
+        /* ID Selector */
+        #title {
+            text-align: center;
+            background-color: #17365d;
+            color: white;
+            padding: 15px;
+        }
+
+        /* Class Selector */
+        .box {
+            background-color: white;
+            margin: 15px auto;
+            padding: 15px;
+            width: 85%;
+            border: 1px solid #ccc;
+        }
+
+        /* Combined Selector */
+        .box h2 {
+            color: #17365d;
+            border-bottom: 2px solid #17365d;
+            padding-bottom: 5px;
+        }
+
+        /* ID Selector */
+        #name {
+            color: #b22222;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Attribute Selector */
+        input[type="text"],
+        input[type="email"] {
+            padding: 7px;
+            width: 220px;
+        }
+
+        /* Class Selector */
+        .highlight {
+            background-color: #fff2a8;
+            padding: 5px;
+        }
+
+        /* Inheritance */
+        .about {
+            color: #444;
+            line-height: 1.5;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #17365d;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 8px;
+            text-align: center;
+        }
+
+        /* Attribute Selector */
+        input[type="submit"] {
+            background-color: #17365d;
+            color: white;
+            padding: 8px 20px;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #17365d;
+            color: white;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="title">STUDENT PROFILE</h1>
+
+    <div class="box">
+
+        <h2>Personal Information</h2>
+
+        <p><b>Name:</b> <span id="name">Risha Jain</span></p>
+        <p><b>Course:</b> B.E. Computer Science Engineering</p>
+        <p><b>University:</b> Chitkara University</p>
+        <p><b>Student ID:</b> 26CSE0106</p>
+        <p><b>Semester:</b> 1st Semester</p>
+
+    </div>
+
+    <div class="box">
+
+        <h2>About Me</h2>
+
+        <p class="about">
+            I am a Computer Science Engineering student interested in
+            programming, web development and new technologies.
+            I enjoy learning coding and creating simple webpages.
+        </p>
+
+        <p class="highlight">
+            My goal is to become a skilled software developer.
+        </p>
+
+    </div>
+
+    <div class="box">
+
+        <h2>Academic Performance</h2>
+
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+                <th>Grade</th>
+            </tr>
+
+            <tr>
+                <td>Programming in C</td>
+                <td>85</td>
+                <td>A</td>
+            </tr>
+
+            <tr>
+                <td>Web Technologies</td>
+                <td>90</td>
+                <td>A+</td>
+            </tr>
+
+            <tr>
+                <td>Mathematics</td>
+                <td>82</td>
+                <td>A</td>
+            </tr>
+
+            <tr>
+                <td>Physics</td>
+                <td>78</td>
+                <td>B+</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <div class="box">
+
+        <h2>Skills & Interests</h2>
+
+        <p>
+            <b>Skills:</b> C Programming, HTML, CSS, Problem Solving
+        </p>
+
+        <p>
+            <b>Hobbies:</b> Coding, Reading, Music and Learning Technology
+        </p>
+
+    </div>
+
+    <div class="box">
+
+        <h2>Feedback Form</h2>
+
+        <form>
+
+            Name:
+            <input type="text" placeholder="Enter name">
+
+            <br><br>
+
+            Email:
+            <input type="email" placeholder="Enter email">
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+
+        </form>
+
+    </div>
+
+    <footer>
+        Student Profile | Chitkara University | CSE
+    </footer>
+
+</body>
+</html>
